@@ -1,5 +1,5 @@
 ---
-permalink: /examples/volume6/hunf_for_red_october_the/
+permalink: /examples/volume6/hunt_for_red_october_the/
 title: The Hunt for Red October (1990) | Minimalist Movie Poster
 description: Minimalist Movie Poster generated using Java and Processing.
 ---

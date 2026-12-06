@@ -465,8 +465,8 @@ Use PDE `File -> Examples... -> Add examples` or follow these links to manually 
 <a href="examples/volume6/good_bye_lenin/">
     <img src="examples/volume6/good_bye_lenin/good-bye-lenin.png" width="120px" title="Good Bye Lenin!"/>
 </a>
-<a href="examples/volume6/hunf_for_red_october_the/">
-    <img src="examples/volume6/hunf_for_red_october_the/the-hunt-for-red-october.png" width="120px" title="The Hunt for Red October"/>
+<a href="examples/volume6/hunt_for_red_october_the/">
+    <img src="examples/volume6/hunt_for_red_october_the/the-hunt-for-red-october.png" width="120px" title="The Hunt for Red October"/>
 </a>
 <a href="examples/volume6/interstellar/">
     <img src="examples/volume6/interstellar/interstellar.png" width="120px" title="Interstellar"/>
