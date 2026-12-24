@@ -462,6 +462,9 @@ Use PDE `File -> Examples... -> Add examples` or follow these links to manually 
 <a href="examples/volume6/ex_machina/">
     <img src="examples/volume6/ex_machina/ex-machina.png" width="120px" title="Ex Machina"/>
 </a>
+<a href="examples/volume6/firefox/">
+    <img src="examples/volume6/firefox/firefox.png" width="120px" title="Firefox"/>
+</a>
 <a href="examples/volume6/good_bye_lenin/">
     <img src="examples/volume6/good_bye_lenin/good-bye-lenin.png" width="120px" title="Good Bye Lenin!"/>
 </a>
@@ -474,10 +477,10 @@ Use PDE `File -> Examples... -> Add examples` or follow these links to manually 
 <a href="examples/volume6/last_tango_in_paris/">
     <img src="examples/volume6/last_tango_in_paris/last-tango-in-paris.png" width="120px" title="Last Tango in Paris"/>
 </a>
+<br class="index-separator"/>
 <a href="examples/volume6/minority_report/">
     <img src="examples/volume6/minority_report/minority-report.png" width="120px" title="Minority Report"/>
 </a>
-<br class="index-separator"/>
 <a href="examples/volume6/movie_lego_the/">
     <img src="examples/volume6/movie_lego_the/the-lego-movie.png" width="120px" title="The Lego Movie"/>
 </a>
@@ -493,10 +496,10 @@ Use PDE `File -> Examples... -> Add examples` or follow these links to manually 
 <a href="examples/volume6/robocop_2014/">
     <img src="examples/volume6/robocop_2014/robocop-2014.png" width="120px" title="RoboCop"/>
 </a>
+<br class="index-separator"/>
 <a href="examples/volume6/spectre/">
     <img src="examples/volume6/spectre/spectre.png" width="120px" title="Spectre"/>
 </a>
-<br class="index-separator"/>
 <a href="examples/volume6/squid_game/">
     <img src="examples/volume6/squid_game/squid-game.png" width="120px" title="Squid Game"/>
 </a>
@@ -512,3 +515,4 @@ Use PDE `File -> Examples... -> Add examples` or follow these links to manually 
 <a href="examples/volume6/x8MM/">
     <img src="examples/volume6/x8MM/8mm.png" width="120px" title="Eight Millimeter"/>
 </a>
+<br class="index-separator"/>
