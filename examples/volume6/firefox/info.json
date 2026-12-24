@@ -1,0 +1,40 @@
+{
+    "Title": "Firefox",
+    "Year": "1982",
+    "Rated": "PG",
+    "Released": "18 Jun 1982",
+    "Runtime": "136 min",
+    "Genre": "Action, Adventure, Thriller",
+    "Director": "Clint Eastwood",
+    "Writer": "Alex Lasker, Wendell Wellman, Craig Thomas",
+    "Actors": "Clint Eastwood, Freddie Jones, David Huffman",
+    "Plot": "A retired air force pilot is sent into the Soviet Union on a mission to steal a prototype jet fighter that can be partially controlled by neuralink.",
+    "Language": "English, Russian",
+    "Country": "United States",
+    "Awards": "N/A",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOTk1MTNjMTUtYjY4Mi00OGI5LTg5ZDgtODliNTM1ZDQyZWNmXkEyXkFqcGc@._V1_QL75_UX380_CR0,8,380,562_.jpg",
+    "Ratings": [
+        {
+            "Source": "Internet Movie Database",
+            "Value": "5.9/10"
+        },
+        {
+            "Source": "Rotten Tomatoes",
+            "Value": "41%"
+        },
+        {
+            "Source": "Metacritic",
+            "Value": "44/100"
+        }
+    ],
+    "Metascore": "44",
+    "imdbRating": "5.9",
+    "imdbVotes": "31,814",
+    "imdbID": "tt0083943",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$46,708,276",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+}
